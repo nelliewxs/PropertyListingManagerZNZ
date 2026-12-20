@@ -2,7 +2,7 @@
 
 Веб-приложение для управления объявлениями о недвижимости на **Spring Boot**.
 
-**Ссылка на репозиторий:** https://github.com/nelliewxs/property-listing-manager2.git
+**Ссылка на репозиторий:** https://github.com/nelliewxs/PropertyListingManagerZNZ
 
 ## Описание предметной области
 
